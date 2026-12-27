@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+        <!-- Hidden until a device is scanned -->
+        <LinearLayout
+            android:id="@+id/form"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <TextView
+                android:id="@+id/dateText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="20sp" />
+            <TextView
+                android:id="@+id/deviceText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textSize="26sp"
+                android:textStyle="bold" />
+            <EditText
+                android:id="@+id/nameBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:hint="Write your name"
+                android:inputType="textPersonName"
+                android:textSize="22sp" />
+            <Button
+                android:id="@+id/saveButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Save"
+                android:textSize="22sp"
+                android:textColor="#FFFFFF"
+                app:backgroundTint="#C2185B"
+                app:cornerRadius="12dp" />
+        </LinearLayout>
+        <TextView
+            android:id="@+id/messageText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:textSize="22sp" />
+        <Button
+            android:id="@+id/scanButton"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:layout_marginTop="210dp"
+            android:text="Scan QR code"
+            android:textSize="22sp"
+            android:textColor="#FFFFFF"
+            app:backgroundTint="#C2185B"
+            app:cornerRadius="12dp" />
+        <Button
+            android:id="@+id/modeButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp"
+            android:text="Dark / Light"
+            android:textSize="14sp"
+            android:textColor="#FFFFFF"
+            app:backgroundTint="#311B92"
+            app:cornerRadius="12dp" />
+        <Button
+            android:id="@+id/tableButton"
+            android:layout_width="200dp"
+            android:layout_height="100dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp"
+            android:text="View table"
+            android:textSize="22sp"
+            android:textColor="#000000"
+            app:backgroundTint="#26C6DA"
+            app:cornerRadius="12dp" />
+    </LinearLayout>
+</ScrollView>

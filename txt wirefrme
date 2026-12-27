@@ -1,0 +1,27 @@
+1-Scan QR: scan the QR code inside it.
+
+2-Scan QR code: Press it to open the camera
+3-Dark and Light: Press it to change the screen color
+4-View table: Press it to open the table\query page
+
+5-Date borrowed: Shows the date of today
+6-Device: Shows the name of the device we scanned
+7-Write your name: Type your name here
+8-Save: Saves your name, the device and the dates
+9-Scan QR code: Press it to open the camera
+10-Dark and Light: Press it to change the screen color
+11-View table: Press it to open the table\query page
+
+12-Message: Shows that it is saved, and the due date.
+
+query page
+13-headline shows what is on loan
+14-text query 2 the answer of query 2
+15- headline shows the search result
+16-text box: type here device name
+17-enter: to start the search
+18-text box show the answer of the search
+19-query 1  headline shows who borrowed
+20-text under query 1 show the answer of query 1
+21-query 3 headline shows what must be returned
+22-text query the answer of query 3

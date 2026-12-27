@@ -1,0 +1,37 @@
+capture of LOGCAT performance 
+
+
+
+
+test table 
++---------+------------------------+------------------------+--------------------------+---------------+-----------+----------------------+
+| Test ID | Test Case              | Test Data              | Expected Result          | Actual Result | Pass/Fail | Industry Standards   |
++---------+------------------------+------------------------+--------------------------+---------------+-----------+----------------------+
+| 1       | Scan the QR code and   | QR data: tablet01      | The system displays the  | (screenshot)  | Pass      | Usability, Quality   |
+|         | display the equipment  |                        | equipment details        |               |           |                      |
+|         | details                |                        | (tablet01) and today's   |               |           |                      |
+|         |                        |                        | date on the screen.      |               |           |                      |
++---------+------------------------+------------------------+--------------------------+---------------+-----------+----------------------+
+| 2       | Verify that the        | Name field: SPACE      | The system displays an   | (screenshot)  | Pass      | Validation,          |
+|         | borrower name field    |                        | error message:           |               |           | Security, Quality    |
+|         | cannot be empty        |                        | "Please write your name" |               |           |                      |
++---------+------------------------+------------------------+--------------------------+---------------+-----------+----------------------+
+| 3       | Verify that the        | Enter the name "lama"  | The system signs out the | (screenshot)  | Pass      | Usability, Quality   |
+|         | sign-out function      | and press the Save     | device and adds a new    |               |           |                      |
+|         | works and updates the  | button                 | record to the database   |               |           |                      |
+|         | database table         |                        | table.                   |               |           |                      |
++---------+------------------------+------------------------+--------------------------+---------------+-----------+----------------------+
+| 4       | Verify that a          | Press the Save button  | The system displays a    | (screenshot)  | Pass      | Usability, Quality   |
+|         | confirmation message   |                        | confirmation message     |               |           |                      |
+|         | is displayed           |                        | with the device name and |               |           |                      |
+|         |                        |                        | due date.                |               |           |                      |
++---------+------------------------+------------------------+--------------------------+---------------+-----------+----------------------+
+| 5       | Verify that the        | Press the Dark/Light   | The app theme switches   | (screenshot)  | Pass      | Accessibility,       |
+|         | Dark/Light button      | button                 | between light mode and   |               |           | Quality              |
+|         | works correctly        |                        | dark mode.               |               |           |                      |
++---------+------------------------+------------------------+--------------------------+---------------+-----------+----------------------+
+| 6       | Verify that Logcat     | Run the application    | Logcat captures and      | (screenshot)  | Pass      | Performance, Quality |
+|         | captures the app       | and open Logcat        | displays the app         |               |           |                      |
+|         | performance correctly  |                        | performance logs without |               |           |                      |
+|         |                        |                        | errors.                  |               |           |                      |
++---------+------------------------+------------------------+--------------------------+---------------+-----------+----------------------+
